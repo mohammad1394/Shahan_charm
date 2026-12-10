@@ -1,5 +1,5 @@
 {
-  "name": "shahan-charmnpx",
+  "name": "shahan-charm",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,17 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.13",
+    "@tanstack/react-query": "^5.108.7",
+    "axios": "^1.22.0",
+    "lucide-react": "^1.89.0",
+    "mongoose": "^9.13.4",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
