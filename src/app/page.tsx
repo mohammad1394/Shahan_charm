@@ -1,4 +1,5 @@
 import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
 
 import HeroSection from "@/features/home/components/hero-section";
 import CategorySection from "@/features/home/components/category-section";
@@ -16,6 +17,8 @@ export default function Home() {
                 <FeaturedProductsSection />
                 <BrandSection />
             </main>
+
+            <Footer />
         </>
     );
 }
