@@ -42,6 +42,7 @@ const categorySchema = new Schema<ICategory>(
             default: true,
         },
 
+
         sortOrder: {
             type: Number,
             default: 0,
